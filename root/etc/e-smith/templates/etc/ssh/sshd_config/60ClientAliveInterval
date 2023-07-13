@@ -1,0 +1,5 @@
+{
+    my $interval = $sshd{ClientAliveInterval} || 15;
+    $OUT = "ClientAliveInterval $interval\n";
+}
+

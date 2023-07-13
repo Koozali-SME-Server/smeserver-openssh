@@ -1,0 +1,4 @@
+{
+    $OUT .= $DB->hosts_allow_spec('sshd');
+    $OUT .= " EXCEPT /etc/hosts.deny_ssh" if ( ( -f "/etc/hosts.deny_ssh") && ($denyhosts{'status'} || 'disabled') eq "enabled" );
+}

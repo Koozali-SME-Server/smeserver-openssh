@@ -1,0 +1,13 @@
+{
+my $MotdStatus = $sshd{'MotdStatus'} || 'enabled';
+
+if ( $MotdStatus eq 'disabled' )
+    {
+    $OUT .= "PrintMotd no\n";
+    }
+
+else
+    {
+    $OUT .= "PrintMotd yes\n";
+    }
+}
