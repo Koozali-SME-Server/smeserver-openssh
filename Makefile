@@ -1,6 +1,6 @@
-# Makefile for source rpm: e-smith-openssh
+# Makefile for source rpm: smeserver-openssh
 # $Id: Makefile,v 1.1 2016/02/05 22:15:50 stephdl Exp $
-NAME := e-smith-openssh
+NAME := smeserver-openssh
 SPECFILE = $(firstword $(wildcard *.spec))
 
 define find-makefile-common

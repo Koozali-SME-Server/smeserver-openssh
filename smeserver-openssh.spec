@@ -1,10 +1,10 @@
 # $Id: e-smith-openssh.spec,v 1.12 2023/07/13 02:38:42 trevorb Exp $
 
-Summary: e-smith module to configure and enable ssh
-%define name e-smith-openssh
+Summary: smeserver module to configure and enable ssh
+%define name smeserver-openssh
 Name: %{name}
 %define version 2.6.0
-%define release 8
+%define release 9
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -23,6 +23,9 @@ Requires: runit
 AutoReqProv: no
 
 %changelog
+* Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-9.sme
+- Rename to smeserver-openssh [SME: 12359]
+
 * Thu Jul 13 2023 cvs2git.sh aka Brian Read <brianr@koozali.org> 2.6.0-8.sme
 - Roll up patches and move to git repo [SME: 12338]
 
@@ -638,8 +641,9 @@ AutoReqProv: no
 * Thu May 11 2000 Charlie Brady <charlieb@e-smith.net>
 - Change rc?.d directory from 3 to 7.
 
+Provides: e-smith-openssh
 %description
-e-smith server enhancement to configure and enable openssh
+smeserver server enhancement to configure and enable openssh
 
 %prep
 %setup
