@@ -20,11 +20,14 @@ Requires: openssh-clients
 Requires: openssh-server
 Requires: e-smith-lib >= 1.15.1-19
 Requires: runit
+Provides: e-smith-openssh
 AutoReqProv: no
 
 %changelog
 * Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
 - Update Release and Version to base version and 1st release for SME11 [SME: 12518]
+- Move Provides: from after Changelog 
+
 
 * Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-9.sme
 - Rename to smeserver-openssh [SME: 12359]
@@ -644,7 +647,6 @@ AutoReqProv: no
 * Thu May 11 2000 Charlie Brady <charlieb@e-smith.net>
 - Change rc?.d directory from 3 to 7.
 
-Provides: e-smith-openssh
 %description
 smeserver server enhancement to configure and enable openssh
 
