@@ -1,1 +1,2 @@
-UsePrivilegeSeparation yes
+# Deprecated in Rocky 8
+# UsePrivilegeSeparation yes
