@@ -29,13 +29,13 @@ AutoReqProv: no
   now comments rsa, dsa, ecdsa,ed25519. dropped rsa1
 
 * Fri Apr 12 2024 John Crisp <jcrisp@safeandsoundit.co.uk> 11.0.0-6.sme
-- Remove option UsePrivilegeSeparation  [SME: 12564]
+- Remove option UsePrivilegeSeparation [SME: 12564]
 
 * Thu Apr 04 2024 Brian Read <brianr@koozali.org> 11.0.0-5.sme
-- Update createlinks to create smeserver-package-update event  [SME: 12579]
+- Update createlinks to create smeserver-package-update event [SME: 12579]
 
 * Thu Apr 04 2024 Brian Read <brianr@koozali.org> 11.0.0-4.sme
-- Set license file to GPL2.0  [SME: 12577]
+- Set license file to GPL2.0 [SME: 12577]
 
 * Tue Mar 26 2024 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-3.sme
 - remove RSA1 support which prevents service start  [SME: 12553]
