@@ -47,7 +47,6 @@ AutoReqProv: no
 - Update Release and Version to base version and 1st release for SME11 [SME: 12518]
 - Move Provides: from after Changelog 
 
-
 * Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-9.sme
 - Rename to smeserver-openssh [SME: 12359]
 
@@ -384,7 +383,7 @@ AutoReqProv: no
 - [1.5.4-01]
 - add -t option to ssh-keygen call in sshd-conf [tonyc]
 
-* Fri Mar  6 2002 Michael G Schwern <schwern@e-smith.com>
+* Fri Mar  8 2002 Michael G Schwern <schwern@e-smith.com>
 - [1.5.3-01]
 - Tested & documented sshd-reload action [schwern 2932]
 - Tested & documented sshd-conf and sshd-conf-startup actions [schwern 2932]
