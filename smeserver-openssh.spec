@@ -4,7 +4,7 @@ Summary: smeserver module to configure and enable ssh
 %define name smeserver-openssh
 Name: %{name}
 %define version 11.0.0
-%define release 6
+%define release 7
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -24,6 +24,10 @@ Provides: e-smith-openssh
 AutoReqProv: no
 
 %changelog
+* Sat Apr 13 2024 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-7.sme
+- fix script to recomment keys [SME: 12612]
+  now comments rsa, dsa, ecdsa,ed25519. dropped rsa1
+
 * Fri Apr 12 2024 John Crisp <jcrisp@safeandsoundit.co.uk> 11.0.0-6.sme
 - Remove option UsePrivilegeSeparation  [SME: 12564]
 
