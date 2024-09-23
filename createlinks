@@ -6,28 +6,13 @@ use esmith::Build::CreateLinks qw(:all);
 foreach (qw(
     /etc/ssh/sshd_config
     /etc/ssh/ssh_config    
-	))
+    /etc/pam.d/sshd
+))
 {
     templates2events("$_", qw(
 	console-save
 	bootstrap-console-save
 	remoteaccess-update
-	smeserver-openssh-update
-	));
-}
-
-foreach (qw(
-    /etc/rssh.conf
-	))
-{
-    templates2events("$_", qw(
-	bootstrap-console-save
-	password-modify
-	remoteaccess-update
-	user-lock
-	user-create
-	user-delete
-	user-modify
 	smeserver-openssh-update
 	));
 }
