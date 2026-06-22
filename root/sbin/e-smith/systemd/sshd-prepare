@@ -76,4 +76,7 @@ do_rsa_keygen
 do_dsa_keygen
 do_ecdsa_keygen
 do_ed25519_keygen
+# always fixing permissions
+chown root:root $ED25519_KEY $ECDSA_KEY $DSA_KEY $RSA_KEY
+chmod 600 $ED25519_KEY $ECDSA_KEY $DSA_KEY $RSA_KEY
 exit 0;

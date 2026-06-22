@@ -4,7 +4,7 @@ Summary: smeserver module to configure and enable ssh
 %define name smeserver-openssh
 Name: %{name}
 %define version 11.0.0
-%define release 13
+%define release 14
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL2.0
@@ -63,6 +63,9 @@ if [ $1 -gt 1 ] ; then
 fi
 
 %changelog
+* Sun Jun 21 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-14.sme
+- strict rule for host private keys [SME: 13619]
+
 * Thu Jul 03 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-13.sme
 - re-add hmac-sha2-512 for backward compatibility [SME: 12968]
 
